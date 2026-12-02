@@ -1,0 +1,24 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# RAG Framework
+langchain
+langchain-community
+langchain-openai
+langchain-chroma
+
+# Document Processing
+pypdf
+
+# LLM and Configuration
+openai
+python-dotenv
+
+# Frontend
+streamlit
+
+# Testing
+pytest
