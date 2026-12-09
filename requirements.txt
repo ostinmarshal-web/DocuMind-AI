@@ -6,9 +6,11 @@ python-multipart
 
 # RAG Framework
 langchain
+langchain-core
 langchain-community
 langchain-openai
 langchain-chroma
+langchain-text-splitters
 
 # Document Processing
 pypdf
@@ -20,5 +22,7 @@ python-dotenv
 # Frontend
 streamlit
 
-# Testing
+# Testing and Retrieval
 pytest
+rank_bm25
+sentence-transformers
