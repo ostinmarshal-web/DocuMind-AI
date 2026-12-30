@@ -1,28 +1,13 @@
-
-# Backend
 fastapi
-uvicorn[standard]
+uvicorn
 python-multipart
-
-# RAG Framework
-langchain
+pydantic
+streamlit
+requests
+python-dotenv
+pypdf
 langchain-core
 langchain-community
 langchain-openai
 langchain-chroma
 langchain-text-splitters
-
-# Document Processing
-pypdf
-
-# LLM and Configuration
-openai
-python-dotenv
-
-# Frontend
-streamlit
-
-# Testing and Retrieval
-pytest
-rank_bm25
-sentence-transformers
