@@ -16,8 +16,15 @@ Key Features
 
 Project Structure
 
-Show Code
-Download diagram SVG
+DocuMind-AI/
+├── app.py             # Streamlit frontend UI (document upload, management, chat)
+├── main.py            # FastAPI backend server (upload, list, delete, ask endpoints)
+├── rag.py             # Query rewriting, semantic retrieval, and grounded LLM generation
+├── store.py           # ChromaDB vector store initialization, indexing, and search
+├── ingest.py          # PDF text extraction, content hashing, and page-level chunking
+├── config.py          # Centralized model names, chunking parameters, and file paths
+├── requirements.txt   # Python dependencies
+└── .env               # Environment variables (OPENAI_API_KEY)
 
 How It Works
 
