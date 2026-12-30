@@ -1,7 +1,7 @@
 
 # DocuMind AI
 
-A clean, modular Retrieval-Augmented Generation (RAG) web application that allows users to upload PDF documents and ask context-aware questions with page-level source citations. Built with **FastAPI, Streamlit, LangChain, OpenAI, and ChromaDB.**
+A clean, modular Retrieval-Augmented Generation (RAG) web application that allows users to upload PDF documents and ask context-aware questions with page-level source citations. Built with **FastAPI, Streamlit, LangChain, OpenAI and ChromaDB.**
 
 ## Key Features
 
@@ -75,13 +75,13 @@ OPENAI_API_KEY=your_openai_api_key
 
 Open two terminals in the project root:
 
-**Terminal 1 — Start the FastAPI Backend:**
+**Terminal 1 - Start the FastAPI Backend:**
 
 ```bash
 uvicorn main:app --reload
 ```
 
-**Terminal 2 — Start the Streamlit Frontend:**
+**Terminal 2 - Start the Streamlit Frontend:**
 
 ```bash
 streamlit run app.py
